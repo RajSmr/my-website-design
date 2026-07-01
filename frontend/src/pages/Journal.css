@@ -1,0 +1,108 @@
+.journal-page { padding-top: 6rem; }
+
+.journal-filters {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  background: var(--charcoal);
+  padding: 1.25rem 0;
+}
+
+.journal-grid-wrap { padding: 3rem 2rem 6rem; }
+
+.journal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.journal-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+}
+
+.journal-card.featured {
+  grid-column: span 2;
+}
+
+.journal-cover {
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: var(--graphite);
+}
+
+.journal-card.featured .journal-cover {
+  aspect-ratio: 21/9;
+}
+
+.journal-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.journal-card:hover .journal-cover img { transform: scale(1.04); }
+
+.journal-cover-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--charcoal) 0%, var(--graphite) 100%);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--ash);
+  font-style: italic;
+}
+
+.journal-card-body { padding: 1.75rem; }
+
+.journal-tag { margin-bottom: 0.75rem; }
+
+.journal-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: var(--ivory);
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+.journal-card.featured h3 { font-size: 1.7rem; }
+
+.journal-card p {
+  font-size: 0.85rem;
+  color: var(--pearl);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.journal-meta {
+  display: flex;
+  gap: 0.5rem;
+  font-family: var(--font-accent);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ash);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 1rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 6rem 0;
+  color: var(--ash);
+}
+.empty-state p { margin-bottom: 1.5rem; }
+
+@media (max-width: 900px) {
+  .journal-grid { grid-template-columns: repeat(2, 1fr); }
+  .journal-card.featured { grid-column: span 1; }
+}
+@media (max-width: 600px) {
+  .journal-grid { grid-template-columns: 1fr; }
+}

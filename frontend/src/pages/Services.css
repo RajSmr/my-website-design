@@ -1,0 +1,75 @@
+.services-page { padding-top: 6rem; }
+.services-content { padding-bottom: 6rem; }
+
+.service-category { margin-bottom: 5rem; }
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.cat-icon { font-size: 1.5rem; }
+
+.category-header h2 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 300;
+  color: var(--ivory);
+}
+
+.category-header .divider {
+  flex: 1;
+  margin: 0;
+}
+
+.service-full-card {
+  padding: 2.5rem;
+}
+
+.sfc-icon {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-full-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--ivory);
+  margin-bottom: 1rem;
+}
+
+.service-full-card p {
+  font-size: 0.9rem;
+  color: var(--pearl);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.sfc-price {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: auto;
+}
+
+.sfc-price strong {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--bronze-light);
+}
+
+.services-cta {
+  text-align: center;
+  padding: 5rem;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: var(--charcoal);
+  margin-top: 4rem;
+}
+
+.services-cta h2 { margin-bottom: 1rem; }
+.services-cta p { color: var(--pearl); margin-bottom: 2.5rem; max-width: 400px; margin-left: auto; margin-right: auto; }
